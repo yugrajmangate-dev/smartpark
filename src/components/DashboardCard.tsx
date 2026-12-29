@@ -5,7 +5,7 @@
 
 'use client'
 
-import { motion } from 'framer-motion'
+import { motion, type Variants } from 'framer-motion'
 import { ReactNode, useMemo } from 'react'
 
 interface DashboardCardProps {
@@ -51,7 +51,7 @@ export const DashboardCard = ({
   badge,
   className = '',
 }: DashboardCardProps) => {
-  const containerVariants = useMemo(
+  const containerVariants = useMemo<Variants>(
     () => ({
       hidden: { opacity: 0, y: 20, scale: 0.95 },
       visible: {
@@ -69,7 +69,7 @@ export const DashboardCard = ({
     [delay]
   )
 
-  const hoverVariants = useMemo(
+  const hoverVariants = useMemo<Variants>(
     () => ({
       rest: { y: 0, borderColor: 'rgba(255, 255, 255, 0.1)' },
       hover: {
