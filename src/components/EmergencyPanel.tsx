@@ -5,7 +5,7 @@
 
 'use client'
 
-import { motion, AnimatePresence } from 'framer-motion'
+import { motion, AnimatePresence, type Variants } from 'framer-motion'
 import { AlertTriangle, Phone, MapPin, FileText, X } from 'lucide-react'
 import { useState } from 'react'
 import { NotificationService } from '@/services/notificationService'
@@ -59,7 +59,7 @@ export const EmergencyPanel = ({
     }
   }
 
-  const emergencyPulseVariants = {
+  const emergencyPulseVariants: Variants = {
     pulse: {
       boxShadow: [
         '0 0 20px rgba(239, 68, 68, 0.3)',

@@ -5,7 +5,7 @@
 
 'use client'
 
-import { motion, AnimatePresence } from 'framer-motion'
+import { motion, AnimatePresence, type Variants } from 'framer-motion'
 import { X, Clock, IndianRupee } from 'lucide-react'
 import { useState, useEffect } from 'react'
 import type { ParkingSlot, ParkingLot } from '@/types'
@@ -66,7 +66,7 @@ export const ReservationModal = ({
 
   const availableSlots = slots.filter((s) => s.status === 'available')
 
-  const modalVariants = {
+  const modalVariants: Variants = {
     hidden: { opacity: 0, scale: 0.95 },
     visible: {
       opacity: 1,
@@ -80,7 +80,7 @@ export const ReservationModal = ({
     },
   }
 
-  const backdropVariants = {
+  const backdropVariants: Variants = {
     hidden: { opacity: 0 },
     visible: { opacity: 1 },
     exit: { opacity: 0 },

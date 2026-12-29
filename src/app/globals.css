@@ -111,6 +111,8 @@ body {
 
 /* ==================== GRADIENT TEXT ==================== */
 .gradient-text {
+  /* Room for the tails of g and y, which the clipped background would cut off. */
+  padding-bottom: 0.15em;
   background: linear-gradient(135deg, #eaeaea 0%, #ff6b2c 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;

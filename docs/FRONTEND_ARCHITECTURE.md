@@ -2,7 +2,7 @@
 
 ## 📋 Project Overview
 
-SmartPark is an enterprise-grade parking management platform with a **"Netflix/Airbnb-level" premium UI**. This document covers the complete front-end implementation using Next.js 14, TypeScript, Tailwind CSS, and Framer Motion.
+SmartPark is an enterprise-grade parking management platform with a **"Netflix/Airbnb-level" premium UI**. This document covers the complete front-end implementation using Next.js 16, TypeScript, Tailwind CSS, and Framer Motion.
 
 ---
 
@@ -513,7 +513,7 @@ export const MyComponent = ({
 - [Tailwind CSS](https://tailwindcss.com)
 - [Recharts](https://recharts.org)
 - [TomTom Maps](https://developer.tomtom.com)
-- [Next.js 14](https://nextjs.org)
+- [Next.js 16](https://nextjs.org)
 
 ---
 
