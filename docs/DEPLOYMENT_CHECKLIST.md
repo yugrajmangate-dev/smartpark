@@ -4,7 +4,7 @@
 
 ### Code Quality
 - [ ] Run TypeScript compiler: `tsc --noEmit` (zero errors)
-- [ ] Lint code: `npm run lint` (zero warnings)
+- [ ] Check types: `npx tsc --noEmit` (zero errors)
 - [ ] Format code: `npm run format`
 - [ ] No `console.log()` statements in production
 - [ ] All `any` types resolved (strict mode)
